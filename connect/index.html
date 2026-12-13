@@ -29,8 +29,8 @@
   <ol>
     <li>Bấm <b>Tải BeeAgent</b>.</li>
     <li>Nếu Android hỏi, cho phép trình duyệt cài ứng dụng từ nguồn này.</li>
-    <li>Cài APK, quay lại trang này.</li>
-    <li>Bấm <b>Mở BeeAgent &amp; kết nối</b>.</li>
+    <li>Cài xong bấm <b>Mở</b> — BeeAgent tự kết nối Reg Center này.</li>
+    <li>Chưa tự kết nối? Quay lại trang này, bấm <b>Mở BeeAgent &amp; kết nối</b>.</li>
   </ol>
   <a class="button" id="download" href="#" rel="nofollow">Tải Takabee Agent</a>
   <a class="button" id="open" href="#" rel="nofollow">Mở BeeAgent &amp; kết nối</a>
@@ -42,8 +42,8 @@
   // 2 bản BeeAgent: link có dấu bản khách (QR: ed=c · link cài mù: #c1/) -> bản KHÁCH (không mật khẩu / bot);
   // link không dấu (mọi link cũ của admin) -> bản ADMIN như trước.
   const BASE = 'https://github.com/duytuan2042-ui/beeagent-downloads/releases/download/';
-  const APK_ADMIN = BASE + 'v0.49.0-auto-permissions/BeeAgent-v0.49.0-auto-permissions-admin-debug.apk';
-  const APK_CUS = BASE + 'cus-v0.49.0-auto-permissions/TakabeeAgent-Customer-v0.49.0-auto-permissions.apk';
+  const APK_ADMIN = BASE + 'v0.53.0-auto-connect/BeeAgent-v0.53.0-auto-connect-admin-debug.apk';
+  const APK_CUS = BASE + 'cus-v0.53.0-auto-connect/TakabeeAgent-Customer-v0.53.0-auto-connect.apk';
   const RE_ADMIN = /^BeeAgent-v[\d.]+.*\.apk$/i;
   const RE_CUS = /^TakabeeAgent-Customer-v[\d.]+.*\.apk$/i;
   // Luôn tải bản MỚI NHẤT đúng loại (kho có lẫn Reg Center / Takabee Reg). Lỗi mạng -> giữ link dự phòng.
@@ -58,6 +58,20 @@
         }
       })
       .catch(() => {});
+  };
+  // v0.53.0: bấm Tải ⇒ chép sẵn link kết nối vào bộ nhớ tạm; mở BeeAgent lần đầu là tự kết nối (không cần quay lại đây).
+  const copyLink = (url) => {
+    const fallback = () => {
+      try {
+        const ta = document.createElement('textarea');
+        ta.value = url; ta.setAttribute('readonly', ''); ta.style.position = 'fixed'; ta.style.opacity = '0';
+        document.body.appendChild(ta); ta.select(); document.execCommand('copy'); ta.remove();
+      } catch (e) {}
+    };
+    try {
+      if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(url).catch(fallback);
+      else fallback();
+    } catch (e) { fallback(); }
   };
   const status = document.getElementById('status');
   const download = document.getElementById('download');
@@ -78,6 +92,7 @@
   download.href = cus ? APK_CUS : APK_ADMIN;
   latest(cus, (u) => { download.href = u; });
   open.href = '../open/' + location.hash;
+  download.addEventListener('click', () => copyLink('https://duytuan2042-ui.github.io/open/' + location.hash));
   status.textContent = 'Mã hợp lệ. Có thể tải và kết nối BeeAgent.';
 })();
 </script>
