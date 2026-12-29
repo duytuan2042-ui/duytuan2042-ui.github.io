@@ -1,0 +1,202 @@
+[
+ {
+  "tag_name": "alitrack-v1.1.0",
+  "draft": false,
+  "body": "SHA-256 4A5AC7D1F497357F631A461C65B71D87A20504591563E8592D574694D23AE483",
+  "assets": [
+   {
+    "name": "TakabeeAliTrack-v1.1.0.apk",
+    "browser_download_url": "https://github.com/duytuan2042-ui/beeagent-downloads/releases/download/alitrack-v1.1.0/TakabeeAliTrack-v1.1.0.apk",
+    "url": "https://api.github.com/repos/duytuan2042-ui/beeagent-downloads/releases/assets/878609758"
+   },
+   {
+    "name": "TakabeeAliTrack-v1.1.0.apk.sha256",
+    "browser_download_url": "https://github.com/duytuan2042-ui/beeagent-downloads/releases/download/alitrack-v1.1.0/TakabeeAliTrack-v1.1.0.apk.sha256",
+    "url": "https://api.github.com/repos/duytuan2042-ui/beeagent-downloads/releases/assets/878609894"
+   }
+  ]
+ },
+ {
+  "tag_name": "alo-v0.11.0",
+  "draft": false,
+  "body": "Kỹ năng đặc biệt + Phòng thí nghiệm drift\n\nSHA-256 B8A64D958AC301B02AF05A03573E3C79582D23C6AA99C604D6F4FA079DC3B4D0",
+  "assets": [
+   {
+    "name": "TakabeeAlo-v0.11.0.apk",
+    "browser_download_url": "https://github.com/duytuan2042-ui/beeagent-downloads/releases/download/alo-v0.11.0/TakabeeAlo-v0.11.0.apk",
+    "url": "https://api.github.com/repos/duytuan2042-ui/beeagent-downloads/releases/assets/759641753"
+   },
+   {
+    "name": "TakabeeAlo-v0.11.0.apk.sha256",
+    "browser_download_url": "https://github.com/duytuan2042-ui/beeagent-downloads/releases/download/alo-v0.11.0/TakabeeAlo-v0.11.0.apk.sha256",
+    "url": "https://api.github.com/repos/duytuan2042-ui/beeagent-downloads/releases/assets/759642048"
+   }
+  ]
+ },
+ {
+  "tag_name": "beeprint-v1.2.0",
+  "draft": false,
+  "body": "Chỉnh cỡ chữ in từng ô ngay dưới khung xem trước (mặc định Tên 11, SĐT 14, Địa chỉ 12.5, 〒 13; nút Mặc định). Chữ 名前 / 電話番号 cỡ 11.\n\n**Cài mới:** tải `BeePrint-Setup-1.2.0.exe` → chạy → Next.\n**Đã cài:** app tự cập nhật khi mở.\n\nSHA-256 setup EAE8329A43C3CB9FB752F8F3D31B2198CAFB1F2D1ED40658884AC31268B2410D\nSHA-256 zip D30EC85E4098BD84B2537FFA2350390B11AE2BEC8E83C21B45340003EB81AFDF",
+  "assets": [
+   {
+    "name": "BeePrint-1.2.0.zip",
+    "browser_download_url": "https://github.com/duytuan2042-ui/beeagent-downloads/releases/download/beeprint-v1.2.0/BeePrint-1.2.0.zip",
+    "url": "https://api.github.com/repos/duytuan2042-ui/beeagent-downloads/releases/assets/661308937"
+   },
+   {
+    "name": "BeePrint-1.2.0.zip.sha256",
+    "browser_download_url": "https://github.com/duytuan2042-ui/beeagent-downloads/releases/download/beeprint-v1.2.0/BeePrint-1.2.0.zip.sha256",
+    "url": "https://api.github.com/repos/duytuan2042-ui/beeagent-downloads/releases/assets/661308996"
+   },
+   {
+    "name": "BeePrint-Setup-1.2.0.exe",
+    "browser_download_url": "https://github.com/duytuan2042-ui/beeagent-downloads/releases/download/beeprint-v1.2.0/BeePrint-Setup-1.2.0.exe",
+    "url": "https://api.github.com/repos/duytuan2042-ui/beeagent-downloads/releases/assets/661308399"
+   },
+   {
+    "name": "BeePrint-Setup-1.2.0.exe.sha256",
+    "browser_download_url": "https://github.com/duytuan2042-ui/beeagent-downloads/releases/download/beeprint-v1.2.0/BeePrint-Setup-1.2.0.exe.sha256",
+    "url": "https://api.github.com/repos/duytuan2042-ui/beeagent-downloads/releases/assets/661308467"
+   }
+  ]
+ },
+ {
+  "tag_name": "beereg-cus-v1.7.0",
+  "draft": false,
+  "body": "Tab Heo: them o Code 2 + nut copy rieng (dong bo voi Reg Center)\n\nSHA-256 44987C73F57E12F6958A02A925106D7B297180A82BB1A092C3B400BFABFEBBF7",
+  "assets": [
+   {
+    "name": "TakabeeReg-Customer-v1.7.0.apk",
+    "browser_download_url": "https://github.com/duytuan2042-ui/beeagent-downloads/releases/download/beereg-cus-v1.7.0/TakabeeReg-Customer-v1.7.0.apk",
+    "url": "https://api.github.com/repos/duytuan2042-ui/beeagent-downloads/releases/assets/794916335"
+   },
+   {
+    "name": "TakabeeReg-Customer-v1.7.0.apk.sha256",
+    "browser_download_url": "https://github.com/duytuan2042-ui/beeagent-downloads/releases/download/beereg-cus-v1.7.0/TakabeeReg-Customer-v1.7.0.apk.sha256",
+    "url": "https://api.github.com/repos/duytuan2042-ui/beeagent-downloads/releases/assets/794916442"
+   }
+  ]
+ },
+ {
+  "tag_name": "beereg-v1.7.0",
+  "draft": false,
+  "body": "Tab Heo: them o Code 2 + nut copy rieng (dong bo voi Reg Center)\n\nSHA-256 ECF84B86FA0E6C08BC2882920788AF545C2A736E42B471F053E269A01ED66BD5",
+  "assets": [
+   {
+    "name": "TakabeeReg-v1.7.0.apk",
+    "browser_download_url": "https://github.com/duytuan2042-ui/beeagent-downloads/releases/download/beereg-v1.7.0/TakabeeReg-v1.7.0.apk",
+    "url": "https://api.github.com/repos/duytuan2042-ui/beeagent-downloads/releases/assets/794914737"
+   },
+   {
+    "name": "TakabeeReg-v1.7.0.apk.sha256",
+    "browser_download_url": "https://github.com/duytuan2042-ui/beeagent-downloads/releases/download/beereg-v1.7.0/TakabeeReg-v1.7.0.apk.sha256",
+    "url": "https://api.github.com/repos/duytuan2042-ui/beeagent-downloads/releases/assets/794914886"
+   }
+  ]
+ },
+ {
+  "tag_name": "cus-v0.60.2-tep-phien-ban",
+  "draft": false,
+  "body": "Kiểm bản mới không còn dính giới hạn lượt hỏi của GitHub. Máy xoay ngang vẫn tự qua được hộp Play Protect khi cập nhật.\n\nSHA-256 6C3204D1B92A2E74C24DC1AC516CBF798A7598E59E09012F5B0B6E8BF249881B",
+  "assets": [
+   {
+    "name": "TakabeeAgent-Customer-v0.60.2-tep-phien-ban.apk",
+    "browser_download_url": "https://github.com/duytuan2042-ui/beeagent-downloads/releases/download/cus-v0.60.2-tep-phien-ban/TakabeeAgent-Customer-v0.60.2-tep-phien-ban.apk",
+    "url": "https://api.github.com/repos/duytuan2042-ui/beeagent-downloads/releases/assets/965717264"
+   },
+   {
+    "name": "TakabeeAgent-Customer-v0.60.2-tep-phien-ban.apk.sha256",
+    "browser_download_url": "https://github.com/duytuan2042-ui/beeagent-downloads/releases/download/cus-v0.60.2-tep-phien-ban/TakabeeAgent-Customer-v0.60.2-tep-phien-ban.apk.sha256",
+    "url": "https://api.github.com/repos/duytuan2042-ui/beeagent-downloads/releases/assets/965717547"
+   }
+  ]
+ },
+ {
+  "tag_name": "do-v0.50.0-m9",
+  "draft": false,
+  "body": "BeeAgent RELEASE cho QR M9 (chu thiet bi, may vua reset). Package com.adba.beeagent, khoa ky release co dinh (cert SHA-256 6D1F12C5...780538B4). Ho so mac dinh: giu app thiet yeu, tu choi quyen, tat am, tat vi tri. Kenh tu cap nhat tag do-v*.\n\nSHA-256 75564E1DCFA1DAB3EBAFEBB9A7A58EEB2AAB9D1A03F02AF29E4B693D503F0788",
+  "assets": [
+   {
+    "name": "BeeAgent-v0.50.0-do-m9-admin-release.apk",
+    "browser_download_url": "https://github.com/duytuan2042-ui/beeagent-downloads/releases/download/do-v0.50.0-m9/BeeAgent-v0.50.0-do-m9-admin-release.apk",
+    "url": "https://api.github.com/repos/duytuan2042-ui/beeagent-downloads/releases/assets/863933127"
+   },
+   {
+    "name": "BeeAgent-v0.50.0-do-m9-admin-release.apk.sha256",
+    "browser_download_url": "https://github.com/duytuan2042-ui/beeagent-downloads/releases/download/do-v0.50.0-m9/BeeAgent-v0.50.0-do-m9-admin-release.apk.sha256",
+    "url": "https://api.github.com/repos/duytuan2042-ui/beeagent-downloads/releases/assets/863933207"
+   }
+  ]
+ },
+ {
+  "tag_name": "regcenter-cus-v2.12.0",
+  "draft": false,
+  "body": "Tab Battery: ngày giờ cập nhật pin hiện ở mọi cỡ ô; máy quá 24 giờ chưa có số pin mới nhấp nháy chậm. QR cài trỏ BeeAgent 0.60.1.\n\n**Cài mới:** tải `BeeRegCenter-Customer-Setup-2.12.0.exe` → chạy → Next. Lần đầu mở app, Windows hỏi tường lửa → Allow.\n**Đã cài:** app tự cập nhật khi mở.\n\nSHA-256 setup 66AF8754B0FC555A8ACD128517121DAF8B65973A66A5C96DD58109241E43C15B\nSHA-256 zip E38A827CAC44E6FE3C27F7E838474AFC5B3AAFE8AF49527B6D2B55F45750AC45",
+  "assets": [
+   {
+    "name": "BeeRegCenter-Customer-2.12.0.zip",
+    "browser_download_url": "https://github.com/duytuan2042-ui/beeagent-downloads/releases/download/regcenter-cus-v2.12.0/BeeRegCenter-Customer-2.12.0.zip",
+    "url": "https://api.github.com/repos/duytuan2042-ui/beeagent-downloads/releases/assets/965617545"
+   },
+   {
+    "name": "BeeRegCenter-Customer-2.12.0.zip.sha256",
+    "browser_download_url": "https://github.com/duytuan2042-ui/beeagent-downloads/releases/download/regcenter-cus-v2.12.0/BeeRegCenter-Customer-2.12.0.zip.sha256",
+    "url": "https://api.github.com/repos/duytuan2042-ui/beeagent-downloads/releases/assets/965618233"
+   },
+   {
+    "name": "BeeRegCenter-Customer-Setup-2.12.0.exe",
+    "browser_download_url": "https://github.com/duytuan2042-ui/beeagent-downloads/releases/download/regcenter-cus-v2.12.0/BeeRegCenter-Customer-Setup-2.12.0.exe",
+    "url": "https://api.github.com/repos/duytuan2042-ui/beeagent-downloads/releases/assets/965610391"
+   },
+   {
+    "name": "BeeRegCenter-Customer-Setup-2.12.0.exe.sha256",
+    "browser_download_url": "https://github.com/duytuan2042-ui/beeagent-downloads/releases/download/regcenter-cus-v2.12.0/BeeRegCenter-Customer-Setup-2.12.0.exe.sha256",
+    "url": "https://api.github.com/repos/duytuan2042-ui/beeagent-downloads/releases/assets/965613755"
+   }
+  ]
+ },
+ {
+  "tag_name": "regcenter-v2.12.0",
+  "draft": false,
+  "body": "Tab Battery: ngày giờ cập nhật pin hiện ở mọi cỡ ô; máy quá 24 giờ chưa có số pin mới nhấp nháy chậm. QR cài trỏ BeeAgent 0.60.1.\n\n**Cài mới:** tải `BeeRegCenter-Setup-2.12.0.exe` → chạy → Next. Lần đầu mở app, Windows hỏi tường lửa → Allow.\n**Đã cài:** app tự cập nhật khi mở.\n\nSHA-256 setup 6D72D0210F3EAAA8B823DC98F40A7314848E8B8529680B415C084EB533251BC5\nSHA-256 zip 485EAC476DA9EF3F419AFDD29FF3FB05C40CD0669987CB7C0D6DF95803C1FF42",
+  "assets": [
+   {
+    "name": "BeeRegCenter-2.12.0.zip",
+    "browser_download_url": "https://github.com/duytuan2042-ui/beeagent-downloads/releases/download/regcenter-v2.12.0/BeeRegCenter-2.12.0.zip",
+    "url": "https://api.github.com/repos/duytuan2042-ui/beeagent-downloads/releases/assets/965616207"
+   },
+   {
+    "name": "BeeRegCenter-2.12.0.zip.sha256",
+    "browser_download_url": "https://github.com/duytuan2042-ui/beeagent-downloads/releases/download/regcenter-v2.12.0/BeeRegCenter-2.12.0.zip.sha256",
+    "url": "https://api.github.com/repos/duytuan2042-ui/beeagent-downloads/releases/assets/965616701"
+   },
+   {
+    "name": "BeeRegCenter-Setup-2.12.0.exe",
+    "browser_download_url": "https://github.com/duytuan2042-ui/beeagent-downloads/releases/download/regcenter-v2.12.0/BeeRegCenter-Setup-2.12.0.exe",
+    "url": "https://api.github.com/repos/duytuan2042-ui/beeagent-downloads/releases/assets/965610367"
+   },
+   {
+    "name": "BeeRegCenter-Setup-2.12.0.exe.sha256",
+    "browser_download_url": "https://github.com/duytuan2042-ui/beeagent-downloads/releases/download/regcenter-v2.12.0/BeeRegCenter-Setup-2.12.0.exe.sha256",
+    "url": "https://api.github.com/repos/duytuan2042-ui/beeagent-downloads/releases/assets/965612386"
+   }
+  ]
+ },
+ {
+  "tag_name": "v0.60.2-tep-phien-ban",
+  "draft": false,
+  "body": "Kiểm bản mới không còn dính giới hạn lượt hỏi của GitHub. Máy xoay ngang vẫn tự qua được hộp Play Protect khi cập nhật.\n\nSHA-256 7B3CAE299E11B4F47A3A0E551AE1E94127A14CCD12ED5EA87833E7D0122DC560",
+  "assets": [
+   {
+    "name": "BeeAgent-v0.60.2-tep-phien-ban-admin-debug.apk",
+    "browser_download_url": "https://github.com/duytuan2042-ui/beeagent-downloads/releases/download/v0.60.2-tep-phien-ban/BeeAgent-v0.60.2-tep-phien-ban-admin-debug.apk",
+    "url": "https://api.github.com/repos/duytuan2042-ui/beeagent-downloads/releases/assets/965717242"
+   },
+   {
+    "name": "BeeAgent-v0.60.2-tep-phien-ban-admin-debug.apk.sha256",
+    "browser_download_url": "https://github.com/duytuan2042-ui/beeagent-downloads/releases/download/v0.60.2-tep-phien-ban/BeeAgent-v0.60.2-tep-phien-ban-admin-debug.apk.sha256",
+    "url": "https://api.github.com/repos/duytuan2042-ui/beeagent-downloads/releases/assets/965717844"
+   }
+  ]
+ }
+]
