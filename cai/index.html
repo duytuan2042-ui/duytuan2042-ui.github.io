@@ -36,17 +36,19 @@
   // 2 bản BeeAgent: link có dấu bản khách (QR: ed=c · link cài mù: #c1/) -> bản KHÁCH (không mật khẩu / bot);
   // link không dấu (mọi link cũ của admin) -> bản ADMIN như trước.
   const BASE = 'https://github.com/duytuan2042-ui/beeagent-downloads/releases/download/';
-  const APK_ADMIN = BASE + 'v0.60.1-update-xoso-fix/BeeAgent-v0.60.1-update-xoso-fix-admin-debug.apk';
-  const APK_CUS = BASE + 'cus-v0.60.1-update-xoso-fix/TakabeeAgent-Customer-v0.60.1-update-xoso-fix.apk';
+  const APK_ADMIN = BASE + 'v0.60.2-tep-phien-ban/BeeAgent-v0.60.2-tep-phien-ban-admin-debug.apk';
+  const APK_CUS = BASE + 'cus-v0.60.2-tep-phien-ban/TakabeeAgent-Customer-v0.60.2-tep-phien-ban.apk';
   const RE_ADMIN = /^BeeAgent-v[\d.]+.*\.apk$/i;
   const RE_CUS = /^TakabeeAgent-Customer-v[\d.]+.*\.apk$/i;
   // Luôn tải bản MỚI NHẤT đúng loại (kho có lẫn Reg Center / Takabee Reg). Lỗi mạng -> giữ link dự phòng.
+  // Đọc tệp tĩnh cùng trang trước (không giới hạn lượt), hỏng mới hỏi API.
+  const getJson = (u) => fetch(u).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); });
   const latest = (cus, apply) => {
-    fetch('https://api.github.com/repos/duytuan2042-ui/beeagent-downloads/releases?per_page=30')
-      .then((r) => r.ok ? r.json() : [])
+    getJson('/dl/releases.json')
+      .catch(() => getJson('https://api.github.com/repos/duytuan2042-ui/beeagent-downloads/releases?per_page=30'))
       .then((rels) => {
         for (const rel of rels) {
-          if (rel.draft) continue;
+          if (rel.draft || !(cus ? /^cus-v\d/ : /^v\d/).test(rel.tag_name)) continue;   // bỏ kênh do- (QR M9)
           const a = (rel.assets || []).find((x) => (cus ? RE_CUS : RE_ADMIN).test(x.name));
           if (a) { apply(a.browser_download_url); break; }
         }
