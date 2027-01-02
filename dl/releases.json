@@ -129,29 +129,29 @@
   ]
  },
  {
-  "tag_name": "regcenter-cus-v2.12.1",
+  "tag_name": "regcenter-cus-v2.13.2",
   "draft": false,
-  "body": "Kiểm bản mới (Reg Center và BeeAgent 0.60.2) không còn dính giới hạn lượt hỏi của GitHub. QR cài trỏ BeeAgent 0.60.2.\n\n**Cài mới:** tải `BeeRegCenter-Customer-Setup-2.12.1.exe` → chạy → Next. Lần đầu mở app, Windows hỏi tường lửa → Allow.\n**Đã cài:** app tự cập nhật khi mở.\n\nSHA-256 setup 02B3F0C50560F870D935790106F591FC88085A8387722D6E55F39AA1DD1D4F1D\nSHA-256 zip CB8E8D02A39E25B2BB0A50D8CED0E858058978FBD298071E12E6D2893396808E",
+  "body": "Tab Heo: cột Giờ tự nhận từ BeeAgent 0.61 trở lên theo mã mời (mã và tên máy giữ nguyên, giờ của BeeAgent luôn được ưu tiên). Sửa kết nối treo làm rơi giờ. Bỏ tab xoso.\n\n**Cài mới:** tải `BeeRegCenter-Customer-Setup-2.13.2.exe` → chạy → Next. Lần đầu mở app, Windows hỏi tường lửa → Allow.\n**Đã cài:** app tự cập nhật khi mở.\n\nSHA-256 setup 1DF6525DD897ADFFA449008FACCE5A753171343354138E4341A24FA6FF79C4F7\nSHA-256 zip E12FDEC812B80993381873A8CBD90D9259C576CC63EF3796CD2F33DF33C2DCD1",
   "assets": [
    {
-    "name": "BeeRegCenter-Customer-2.12.1.zip",
-    "browser_download_url": "https://github.com/duytuan2042-ui/beeagent-downloads/releases/download/regcenter-cus-v2.12.1/BeeRegCenter-Customer-2.12.1.zip",
-    "url": "https://api.github.com/repos/duytuan2042-ui/beeagent-downloads/releases/assets/965749420"
+    "name": "BeeRegCenter-Customer-2.13.2.zip",
+    "browser_download_url": "https://github.com/duytuan2042-ui/beeagent-downloads/releases/download/regcenter-cus-v2.13.2/BeeRegCenter-Customer-2.13.2.zip",
+    "url": "https://api.github.com/repos/duytuan2042-ui/beeagent-downloads/releases/assets/988679863"
    },
    {
-    "name": "BeeRegCenter-Customer-2.12.1.zip.sha256",
-    "browser_download_url": "https://github.com/duytuan2042-ui/beeagent-downloads/releases/download/regcenter-cus-v2.12.1/BeeRegCenter-Customer-2.12.1.zip.sha256",
-    "url": "https://api.github.com/repos/duytuan2042-ui/beeagent-downloads/releases/assets/965749845"
+    "name": "BeeRegCenter-Customer-2.13.2.zip.sha256",
+    "browser_download_url": "https://github.com/duytuan2042-ui/beeagent-downloads/releases/download/regcenter-cus-v2.13.2/BeeRegCenter-Customer-2.13.2.zip.sha256",
+    "url": "https://api.github.com/repos/duytuan2042-ui/beeagent-downloads/releases/assets/988681218"
    },
    {
-    "name": "BeeRegCenter-Customer-Setup-2.12.1.exe",
-    "browser_download_url": "https://github.com/duytuan2042-ui/beeagent-downloads/releases/download/regcenter-cus-v2.12.1/BeeRegCenter-Customer-Setup-2.12.1.exe",
-    "url": "https://api.github.com/repos/duytuan2042-ui/beeagent-downloads/releases/assets/965746081"
+    "name": "BeeRegCenter-Customer-Setup-2.13.2.exe",
+    "browser_download_url": "https://github.com/duytuan2042-ui/beeagent-downloads/releases/download/regcenter-cus-v2.13.2/BeeRegCenter-Customer-Setup-2.13.2.exe",
+    "url": "https://api.github.com/repos/duytuan2042-ui/beeagent-downloads/releases/assets/988676301"
    },
    {
-    "name": "BeeRegCenter-Customer-Setup-2.12.1.exe.sha256",
-    "browser_download_url": "https://github.com/duytuan2042-ui/beeagent-downloads/releases/download/regcenter-cus-v2.12.1/BeeRegCenter-Customer-Setup-2.12.1.exe.sha256",
-    "url": "https://api.github.com/repos/duytuan2042-ui/beeagent-downloads/releases/assets/965746623"
+    "name": "BeeRegCenter-Customer-Setup-2.13.2.exe.sha256",
+    "browser_download_url": "https://github.com/duytuan2042-ui/beeagent-downloads/releases/download/regcenter-cus-v2.13.2/BeeRegCenter-Customer-Setup-2.13.2.exe.sha256",
+    "url": "https://api.github.com/repos/duytuan2042-ui/beeagent-downloads/releases/assets/988677823"
    }
   ]
  },
