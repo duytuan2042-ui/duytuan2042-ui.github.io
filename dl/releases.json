@@ -95,19 +95,19 @@
   ]
  },
  {
-  "tag_name": "cus-v0.61.4-khoa-xoay",
+  "tag_name": "cus-v0.61.5-khoa-xoay",
   "draft": false,
-  "body": "Mới: Luôn khoá xoay (dọc). Vysor hay lệnh ADB mở khoá xoay thì BeeAgent tự khoá lại sau khoảng 1 giây, kể cả sau khi khởi động lại máy; bật/tắt trong tab Thiết bị. Sửa hộp báo bản mới bị mất khi màn hình xoay.\n\nSHA-256 7949436A0B5BA148BAD309E65BD74B097998A27FCFF6AE3743E7F56A2D3351F6",
+  "body": "Luôn khoá xoay (dọc) bật sẵn khi cài mới. Vừa cấp quyền Sửa cài đặt hệ thống là máy khoá dọc ngay; còn thiếu quyền thì tab Thiết bị báo rõ. Muốn xoay máy thì bỏ chọn trong tab Thiết bị.\n\nSHA-256 4FC6CE52D8A05A47D46BB3B820963B5E79B227CD1B3CFA7A9252E1A3897117D2",
   "assets": [
    {
-    "name": "TakabeeAgent-Customer-v0.61.4-khoa-xoay.apk",
-    "browser_download_url": "https://github.com/duytuan2042-ui/beeagent-downloads/releases/download/cus-v0.61.4-khoa-xoay/TakabeeAgent-Customer-v0.61.4-khoa-xoay.apk",
-    "url": "https://api.github.com/repos/duytuan2042-ui/beeagent-downloads/releases/assets/988960380"
+    "name": "TakabeeAgent-Customer-v0.61.5-khoa-xoay.apk",
+    "browser_download_url": "https://github.com/duytuan2042-ui/beeagent-downloads/releases/download/cus-v0.61.5-khoa-xoay/TakabeeAgent-Customer-v0.61.5-khoa-xoay.apk",
+    "url": "https://api.github.com/repos/duytuan2042-ui/beeagent-downloads/releases/assets/989037518"
    },
    {
-    "name": "TakabeeAgent-Customer-v0.61.4-khoa-xoay.apk.sha256",
-    "browser_download_url": "https://github.com/duytuan2042-ui/beeagent-downloads/releases/download/cus-v0.61.4-khoa-xoay/TakabeeAgent-Customer-v0.61.4-khoa-xoay.apk.sha256",
-    "url": "https://api.github.com/repos/duytuan2042-ui/beeagent-downloads/releases/assets/988960483"
+    "name": "TakabeeAgent-Customer-v0.61.5-khoa-xoay.apk.sha256",
+    "browser_download_url": "https://github.com/duytuan2042-ui/beeagent-downloads/releases/download/cus-v0.61.5-khoa-xoay/TakabeeAgent-Customer-v0.61.5-khoa-xoay.apk.sha256",
+    "url": "https://api.github.com/repos/duytuan2042-ui/beeagent-downloads/releases/assets/989037657"
    }
   ]
  },
