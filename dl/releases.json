@@ -183,19 +183,19 @@
   ]
  },
  {
-  "tag_name": "v0.61.3-heo-dong-bo",
+  "tag_name": "v0.61.4-khoa-xoay",
   "draft": false,
-  "body": "Nút 🐷: đọc mã mời + giờ đếm ngược trên TikTok Lite rồi tự gửi về đúng dòng tab Heo của Reg Center; giữ giờ trong máy, Reg Center mở lại là gửi lại. Nhận được trang heo trên máy có nút hẹp và khi màn rương đầu ngày che nút. Sửa kết nối treo. Bỏ chức năng xoso.\n\nSHA-256 CFC560B857605246E94C8161551B8087A474B72FF45F46F8FB19101C2431FAC6",
+  "body": "Mới: Luôn khoá xoay (dọc). Vysor hay lệnh ADB mở khoá xoay thì BeeAgent tự khoá lại sau khoảng 1 giây, kể cả sau khi khởi động lại máy; bật/tắt trong tab Thiết bị. Sửa hộp báo bản mới bị mất khi màn hình xoay.\n\nSHA-256 A1DBB705D49FA0A28C1661E0857E04F2BCB7A7B2B3438D25CBB7B7B3E5E94758",
   "assets": [
    {
-    "name": "BeeAgent-v0.61.3-heo-dong-bo-admin-debug.apk",
-    "browser_download_url": "https://github.com/duytuan2042-ui/beeagent-downloads/releases/download/v0.61.3-heo-dong-bo/BeeAgent-v0.61.3-heo-dong-bo-admin-debug.apk",
-    "url": "https://api.github.com/repos/duytuan2042-ui/beeagent-downloads/releases/assets/988652019"
+    "name": "BeeAgent-v0.61.4-khoa-xoay-admin-debug.apk",
+    "browser_download_url": "https://github.com/duytuan2042-ui/beeagent-downloads/releases/download/v0.61.4-khoa-xoay/BeeAgent-v0.61.4-khoa-xoay-admin-debug.apk",
+    "url": "https://api.github.com/repos/duytuan2042-ui/beeagent-downloads/releases/assets/988957688"
    },
    {
-    "name": "BeeAgent-v0.61.3-heo-dong-bo-admin-debug.apk.sha256",
-    "browser_download_url": "https://github.com/duytuan2042-ui/beeagent-downloads/releases/download/v0.61.3-heo-dong-bo/BeeAgent-v0.61.3-heo-dong-bo-admin-debug.apk.sha256",
-    "url": "https://api.github.com/repos/duytuan2042-ui/beeagent-downloads/releases/assets/988652121"
+    "name": "BeeAgent-v0.61.4-khoa-xoay-admin-debug.apk.sha256",
+    "browser_download_url": "https://github.com/duytuan2042-ui/beeagent-downloads/releases/download/v0.61.4-khoa-xoay/BeeAgent-v0.61.4-khoa-xoay-admin-debug.apk.sha256",
+    "url": "https://api.github.com/repos/duytuan2042-ui/beeagent-downloads/releases/assets/988957831"
    }
   ]
  }
